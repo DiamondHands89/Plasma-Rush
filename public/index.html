@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Hollow Gale</title>
+<meta name="claude:search" content="Hollow Gale is a side-scrolling 2D run-and-gun platform shooter played in the browser. The player dashes, glides and shoots bell-headed automatons through a 25-mission campaign in a cut-paper dusk landscape, with bosses, 24 weapons, weapon and character upgrades, a survival mode and a shop.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="game" aria-label="Game view"></canvas>
+<div id="touch" hidden>
+  <div class="stick left" data-pad="move"><i></i></div>
+  <div class="stick right" data-pad="aim"><i></i></div>
+  <button class="pad jump" data-pad="jump">Jump</button>
+  <button class="pad dash" data-pad="dash">Dash</button>
+  <button class="pad lull" data-pad="lull">Lull</button>
+  <button class="pad swap" data-pad="swap">Swap</button>
+  <button class="pad reload" data-pad="reload">Load</button>
+  <button class="pad pause" data-pad="pause" aria-label="Pause">II</button>
+</div>
+<div id="ui"></div>
+<div id="modal" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
