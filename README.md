@@ -19,6 +19,12 @@ Needs Node 22.13 or newer.
 
 Without a Stripe key the shop runs in preview: purchases are pretend and labelled that way. With `NODE_ENV=production` and no key, the shop is closed instead.
 
+## Free hosting on GitHub Pages
+
+Settings → Pages → Deploy from a branch → `main` / root. The game then plays at
+`https://diamondhands89.github.io/Plasma-Rush/`, which is where Diamond Hub links. Pages has no server, so
+the shop shows as closed there; missions, upgrades and local saves all work.
+
 ## Taking real payments
 
 1. Create a Stripe account and copy `.env.example` to `.env`. Start with **test mode** keys (`sk_test_...`).
